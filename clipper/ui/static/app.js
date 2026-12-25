@@ -1038,7 +1038,7 @@ const KEY_LABELS = { client_id: "Client ID", client_secret: "Client secret", cli
   app_id: "App ID", app_secret: "App secret", config_id: "Configuration ID (optional)" };
 const TIKTOK_PRIVACY = { PUBLIC_TO_EVERYONE: "Everyone", MUTUAL_FOLLOW_FRIENDS: "Friends",
   FOLLOWER_OF_CREATOR: "Followers", SELF_ONLY: "Only me" };
-const GUIDE_URL = "https://github.com/BeastNoah/Clipper/blob/claude/clipper-pipeline/docs/publishing.md";
+const GUIDE_URL = "https://github.com/BeastNoah/Clipper/blob/HEAD/docs/publishing.md";
 
 async function showAccounts() {
   const dialog = $("#accounts-dialog"), body = $("#accounts-body");
